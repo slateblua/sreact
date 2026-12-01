@@ -1,7 +1,7 @@
-import com.slateblua.ExplicitMidpoint;
-import com.slateblua.ReactionSimulation;
-import com.slateblua.simulation.KmcSimulationResult;
-import com.slateblua.state.State;
+package com.slateblua;
+
+import com.slateblua.lib.simulation.KmcSimulationResult;
+import com.slateblua.lib.state.State;
 
 public class ProgramEntry {
     public static void main(String[] args) {

@@ -1,7 +1,7 @@
 package com.slateblua;
 
-import com.slateblua.simulation.AbstractSimulation;
-import com.slateblua.state.State;
+import com.slateblua.lib.simulation.AbstractSimulation;
+import com.slateblua.lib.state.State;
 
 import java.util.random.RandomGenerator;
 

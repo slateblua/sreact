@@ -1,6 +1,6 @@
 package com.slateblua;
 
-import com.slateblua.state.State;
+import com.slateblua.lib.state.State;
 
 public class ExplicitMidpoint {
     private final double alpha;

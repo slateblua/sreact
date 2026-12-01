@@ -1,8 +1,8 @@
-package com.slateblua.simulation;
+package com.slateblua.lib.simulation;
 
-import com.slateblua.state.State;
-import com.slateblua.state.TransitionMatrix;
-import com.slateblua.util.SMathUtils;
+import com.slateblua.lib.state.State;
+import com.slateblua.lib.state.TransitionMatrix;
+import com.slateblua.lib.util.SMathUtils;
 
 import java.util.Objects;
 import java.util.Random;
